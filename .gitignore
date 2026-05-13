@@ -1,0 +1,49 @@
+# ──────────────────────────────────────────────────
+# 기획서 (Push 제외)
+# ──────────────────────────────────────────────────
+auto_claim_risk_service_draft.md
+
+# ──────────────────────────────────────────────────
+# macOS
+# ──────────────────────────────────────────────────
+.DS_Store
+
+# ──────────────────────────────────────────────────
+# Next.js / Node (app/.gitignore와 동일 규칙을 루트에도 적용)
+# ──────────────────────────────────────────────────
+node_modules/
+.pnp
+.pnp.*
+.yarn/*
+!.yarn/patches
+!.yarn/plugins
+!.yarn/releases
+!.yarn/versions
+
+# build
+.next/
+out/
+build/
+coverage/
+
+# logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+
+# env
+.env*
+
+# vercel / typescript artefacts
+.vercel
+*.tsbuildinfo
+next-env.d.ts
+
+# editor / OS
+.idea/
+.vscode/
+*.swp
+
+# Claude / agent caches (필요 시 푸시 원하면 주석 처리)
+.claude/
